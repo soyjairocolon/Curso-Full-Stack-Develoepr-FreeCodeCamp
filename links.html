@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="links.css" />
+  <title>Trabajando con enlaces</title>
+</head>
+
+<body>
+  <main>
+    <div style="display: flex; flex-direction: column; gap: 2rem; margin: 30px;">
+      <a href="https://jairocolon.dev" target="_self">Probando atributos de links</a>
+
+      <!-- Ejemplo de Ruta ABSOLUTA -->
+      <div style="margin: 30px 20px;">
+        <p><strong>Ejemplo de Ruta ABSOLUTA</strong></p>
+        <ul>
+          <li>
+            <a href="https://design-style-guide.freecodecamp.org/img/fcc_secondary_small.svg">
+              https://design-style-guide.freecodecamp.org/img/fcc_secondary_small.svg
+            </a>
+          </li>
+          <li>
+            <p>
+              Read more on the
+              <a
+                href="/Users/user/Desktop/fCC/script-code/absolute-vs-relative-paths/pages/about.html">/Users/user/Desktop/fCC/script-code/absolute-vs-relative-paths/pages/about.html</a>
+            </p>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Ejemplo de Ruta RELATIVA -->
+      <div style="margin: 20px;">
+        <p><strong>Ejemplo de Ruta RELATIVA</strong></p>
+        <ul>
+          <li>
+            <p>
+              Read more on the
+              <a href="about.html">about.html</a>
+            </p>
+          </li>
+          <li>
+            <p>
+              Read more on the
+              <a href="/contacto/">/contacto/</a>
+            </p>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div style="margin: 30px;">
+      <h2>Estados de los enlaces</h2>
+      <p>:link | :visited | :hover | :focus | :active</p>
+      <div>
+        <a href="https://freecodecamp.org" target="_blank">Visit freeCodeCamp</a>
+      </div>
+    </div>
+  </main>
+</body>
+
+</html>
